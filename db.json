@@ -24,17 +24,45 @@
   "products":[
     {
 "id":00028,
-    "name":"Cake 'Unicorn Man'",
-    "photo": "https://i.pinimg.com/736x/f9/7b/1c/f97b1cec07e200bba17436ee69bb0cee.jpg",
-    "description": "A beautiful cake that would fit perfectly for your kid's birthday!",
-    "price": 2500
+    "name":"'Golden Wind' plush bundle",
+    "photo": "https://i.pinimg.com/1200x/6d/ab/cd/6dabcdcc5cd20ed7520f95cee44a13a2.jpg",
+    "description": "A bundle of plush toys with Bucciarati gang!",
+    "price": 9000
     }
     {
+"id":00029,
+    "name":"Diego Brando",
+    "photo": "https://i.pinimg.com/1200x/61/cd/04/61cd04e9f6e80cc7b90a07fe04de24e4.jpg",
+    "description": "10cm Diego Brando plushie.",
+    "price": 1500
+    }
+      {
 "id":00030,
-    "name":"Cake 'Stupid Shit'",
-    "photo": "https://i.pinimg.com/1200x/39/fb/ae/39fbae43f26086f2e20f15e9d6c2c6df.jpg",
-    "description": "Idk what to say.",
-    "price": 0
+    "name":"Joseph Joestar part 2",
+    "photo": "https://i.pinimg.com/736x/d8/45/3b/d8453b0b08e74d2a81b15f2f856e5cde.jpg",
+    "description": "10cm Joseph Joestar plushie.",
+    "price": 1500
+    }
+      {
+"id":00031,
+    "name":"Guido Mista",
+    "photo": "https://i.pinimg.com/736x/ad/d3/51/add3511eb7a25eac9e9da8e47b364a32.jpg",
+    "description": "10cm Guido Mista plushie.",
+    "price": 1500
+    }
+      {
+"id":00032,
+    "name":"Kars",
+    "photo": "https://i.pinimg.com/736x/79/4b/7c/794b7c00a51b1bd3b6016b8ceff0c664.jpg",
+    "description": "10cm Kars plushie.",
+    "price": 1500
+    }
+      {
+"id":00033,
+    "name":"Kishibe Rohan",
+    "photo": "https://i.pinimg.com/1200x/dc/e3/da/dce3daf80f07929742dbf18cab6b3ec9.jpg",
+    "description": "10cm Kishibe Rohan plushie.",
+    "price": 1500
     }
   ]
 }
