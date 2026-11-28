@@ -23,45 +23,45 @@
   ]
   "products":[
     {
-"id":00028,
+"id":3,
     "name":"'Golden Wind' plush bundle",
     "photo": "https://i.pinimg.com/1200x/6d/ab/cd/6dabcdcc5cd20ed7520f95cee44a13a2.jpg",
     "description": "A bundle of plush toys with Bucciarati gang!",
     "price": 9000
-    }
+    },
     {
-"id":00029,
+"id":4,
     "name":"Diego Brando",
     "photo": "https://i.pinimg.com/1200x/61/cd/04/61cd04e9f6e80cc7b90a07fe04de24e4.jpg",
-    "description": "10cm Diego Brando plushie.",
+    "description": "10cm Diego Brando plushie!",
     "price": 1500
-    }
+    },
       {
-"id":00030,
+"id":5,
     "name":"Joseph Joestar part 2",
     "photo": "https://i.pinimg.com/736x/d8/45/3b/d8453b0b08e74d2a81b15f2f856e5cde.jpg",
-    "description": "10cm Joseph Joestar plushie.",
+    "description": "10cm Joseph Joestar plushie!",
     "price": 1500
-    }
+    },
       {
-"id":00031,
+"id":6,
     "name":"Guido Mista",
     "photo": "https://i.pinimg.com/736x/ad/d3/51/add3511eb7a25eac9e9da8e47b364a32.jpg",
-    "description": "10cm Guido Mista plushie.",
+    "description": "10cm Guido Mista plushie!",
     "price": 1500
-    }
+    },
       {
-"id":00032,
+"id":7,
     "name":"Kars",
     "photo": "https://i.pinimg.com/736x/79/4b/7c/794b7c00a51b1bd3b6016b8ceff0c664.jpg",
-    "description": "10cm Kars plushie.",
+    "description": "10cm Kars plushie!",
     "price": 1500
-    }
+    },
       {
-"id":00033,
+"id":8,
     "name":"Kishibe Rohan",
     "photo": "https://i.pinimg.com/1200x/dc/e3/da/dce3daf80f07929742dbf18cab6b3ec9.jpg",
-    "description": "10cm Kishibe Rohan plushie.",
+    "description": "10cm Kishibe Rohan plushie!",
     "price": 1500
     }
   ]
